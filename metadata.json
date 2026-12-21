@@ -1,0 +1,6 @@
+{
+  "name": "Bill Collect",
+  "description": "Offline WiFi & ISP bill collection, office handover, customer history, PDF reports, PIN & biometric lock manager for Banskhali, Chittagong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

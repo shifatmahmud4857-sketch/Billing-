@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bill Collect</string>
+    <string name="developer_by">Developer By</string>
+    <string name="developer_name">Shifat Mahmud</string>
+    <string name="developer_contact">Contact: 01859214857</string>
+    <string name="developer_location">Banskhali, Chittagong, Bangladesh</string>
+    <string name="duplicate_bill_title">সতর্কবার্তা (Duplicate Alert)</string>
+    <string name="duplicate_bill_message">এই গ্রাহকের এই মাসের বিল ইতিমধ্যে জমা হয়েছে। আপনি কি দ্বিতীয়বার বিল এন্ট্রি করতে চান?</string>
+    <string name="delete_bill_title">বিল মুছে ফেলুন (Delete Bill)</string>
+    <string name="delete_bill_message">আপনি কি নিশ্চিতভাবে এই বিলটি মুছে ফেলতে চান?</string>
+</resources>
